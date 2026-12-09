@@ -1,0 +1,16 @@
+{
+    "version": "1.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/igbanam/homebrew-servings/releases/download/v1.1.0/reckless-windows-amd64.exe.zip",
+            "bin": [
+                "reckless.exe"
+            ],
+            "hash": "d3a5b7c5ad8971332936feac78e36ee5d4eb4f0619bd38fb68f2c13ecf1c6153"
+        }
+    },
+    "homepage": "https://github.com/igbanam/homebrew-servings/blob/release/docs/reckless.md",
+    "license": "MIT",
+    "description": "LSP server for Ledger CLI and HLedger",
+    "notes": "reckless is a language server: point your editor's LSP client at reckless.exe for .ledger and .journal files."
+}
